@@ -1,0 +1,8 @@
+# Jangan pernah commit config pribadi / API key
+opencode.json
+opencode.jsonc
+.env
+.env.*
+!opencode.example.json
+*.bak
+*.bak-*
